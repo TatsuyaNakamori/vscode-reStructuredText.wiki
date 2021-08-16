@@ -1,1 +1,1 @@
-Init Footer
+[Document](https://tatsuyanakamori.github.io/vscode-reStructuredText/)
